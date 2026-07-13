@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "race": { "name": "Spa 24H Mock", "duration_hours": 24, "track": "Spa-Francorchamps" },
+  "car": { "number": "27", "class": "GT3", "model": "Generic GT3" },
+  "baseline_lap_time_ms": 138000,
+  "fuel_liters_per_lap": 2.6,
+  "target_stint_laps": 27,
+  "tyre_degradation_ms_per_lap": 350,
+  "laps": [
+    { "stint_lap": 1, "classification": "out_lap", "lap_time_ms": 145000, "fuel_used_liters": 2.75 },
+    { "stint_lap": 2, "classification": "normal", "lap_time_ms": 138220, "fuel_used_liters": 2.59 },
+    { "stint_lap": 12, "classification": "normal", "lap_time_ms": 141850, "fuel_used_liters": 2.61 },
+    { "stint_lap": 18, "classification": "yellow_flag", "lap_time_ms": 166000, "fuel_used_liters": 2.10 },
+    { "stint_lap": 21, "classification": "data_gap", "lap_time_ms": null, "fuel_used_liters": null },
+    { "stint_lap": 27, "classification": "in_lap", "lap_time_ms": 158000, "fuel_used_liters": 2.30 }
+  ]
+}

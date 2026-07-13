@@ -1,0 +1,14 @@
+{
+  "name": "endurance-pit-wall",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@10.17.1",
+  "scripts": {
+    "dev": "pnpm --dir apps/desktop dev",
+    "build": "pnpm --dir apps/desktop build",
+    "lint": "pnpm --dir apps/desktop lint",
+    "test": "pnpm --dir apps/desktop test",
+    "test:e2e": "pnpm --dir apps/desktop test:e2e",
+    "tauri": "pnpm --dir apps/desktop tauri"
+  }
+}

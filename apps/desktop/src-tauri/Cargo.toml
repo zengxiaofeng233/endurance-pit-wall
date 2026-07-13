@@ -1,0 +1,31 @@
+[package]
+name = "endurance-pit-wall"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "endurance-pit-wall"
+path = "src/main.rs"
+
+[dependencies]
+domain.workspace = true
+ac-telemetry = { path = "../../../crates/ac-telemetry" }
+storage = { path = "../../../crates/storage" }
+strategy-core = { path = "../../../crates/strategy-core" }
+telemetry-core = { path = "../../../crates/telemetry-core" }
+rusqlite = "=0.37.0"
+serde.workspace = true
+serde_json.workspace = true
+tauri = { version = "=2.11.5" }
+tokio.workspace = true
+tracing = "=0.1.41"
+tracing-appender = "=0.2.3"
+tracing-subscriber = { version = "=0.3.20", features = ["fmt", "env-filter"] }
+uuid.workspace = true
+
+[build-dependencies]
+tauri-build = { version = "=2.6.3" }
+
+[lints]
+workspace = true
